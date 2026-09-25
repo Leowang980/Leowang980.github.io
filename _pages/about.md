@@ -116,6 +116,18 @@ author_profile: false
       <h2>Publications</h2>
     </div>
     <div class="publication-list">
+      <article class="publication" id="jevsoup">
+        <figure class="publication__thumb">
+          <img src="/images/publications/JevSoup.png" alt="JevSoup framework: System One expert routing and System Two orthogonal LoRA composition">
+        </figure>
+        <div class="publication__content">
+          <h3><a href="/files/JevSoup.pdf">JevSoup: System-One Routing for Training-Free LoRA Composition.</a></h3>
+          <p>Xiuying Wang, Jiahua Cheng, Shuotian Li, Yufan Cheng, Bowen Deng, Zhexuan Bai, Yichen Li</p>
+          <p><a href="/files/JevSoup.pdf">PDF</a> · <a href="https://github.com/Leowang980/JevSoup">Code</a></p>
+        </div>
+        <div class="publication__venue">Preprint 2026</div>
+      </article>
+
       <article class="publication">
         <figure class="publication__thumb">
           <img src="/images/publications/Li-FIL.png" alt="Lightweight federated incremental learning thumbnail">
