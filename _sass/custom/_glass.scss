@@ -98,8 +98,6 @@ body {
 }
 
 .masthead {
-  position: absolute !important;
-  top: 0 !important;
   width: 100% !important;
   z-index: 1000 !important;
   pointer-events: none;
@@ -843,7 +841,7 @@ html[data-theme="dark"] .greedy-nav .hidden-links {
 
   .home-hero {
     min-height: auto;
-    padding-top: 4rem;
+    padding-top: 1.5rem;
   }
 
   .home-hero__side {
