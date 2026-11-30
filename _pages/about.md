@@ -56,7 +56,7 @@ author_profile: false
           I have been fortunate to receive kind and valuable guidance from <a href="https://yichenli-hust.github.io/">Yichen Li</a> and <a href="https://jingkangyang.com/">Dr. Jingkang Yang</a>. With Yichen, I work on federated learning and continual learning. With Dr. Yang, I explore egocentric AI and multimodal learning.
         </p>
         <p>
-          I also had a valuable time at <a href="https://synvo.ai/">Synvo.ai</a>, building VLM-powered agent systems for real-world retail scenarios, and I am currently working with Action Intelligence on scalable egocentric data collection for embodied AI.
+          During my internships, I built a vision-language copilot for retail at <a href="https://synvo.ai/">Synvo.ai</a> and worked on egocentric data collection for embodied AI at Action Intelligence.
         </p>
         <p>
           My research lies in Multimodality, Egocentric AI, Agentic Memory, Federated Learning, and Continual Learning. Feel free to reach out for collaborations, questions, or just to chat.
@@ -71,6 +71,10 @@ author_profile: false
       <h2>News</h2>
     </div>
     <div class="news-list">
+      <article class="news-item">
+        <time datetime="2026-09">Sep 2026</time>
+        <p>Two of our papers on federated learning were accepted to NeurIPS 2026, one on <a href="/cv/#prototype-regularization">statistical prototype regularization</a> and one on <a href="/cv/#heterogeneity-aware-distillation">heterogeneity-aware distillation</a>.</p>
+      </article>
       <article class="news-item">
         <time>May 2026</time>
         <p>Started as a Research Engineer Intern at Action Intelligence, working on scalable egocentric data collection for embodied AI.</p>
@@ -87,16 +91,16 @@ author_profile: false
         <time>Sep 2025</time>
         <p><em>Feature Distillation is the Better Choice for Model-Heterogeneous Federated Learning</em>, my first paper, was accepted to NeurIPS 2025. Grateful to Yichen Li for his guidance.</p>
       </article>
-      <article class="news-item">
-        <time>Aug 2025</time>
-        <p>Started as a Research Engineer Intern at Synvo.ai, working on VLM-powered agent systems for retail scenarios.</p>
-      </article>
       <details class="news-more">
         <summary>
           <span class="news-more__show">View older news</span>
           <span class="news-more__hide">Hide older news</span>
         </summary>
         <div class="news-more__list">
+          <article class="news-item">
+            <time>Aug 2025</time>
+            <p>Started as a Research Engineer Intern at Synvo.ai, working on VLM-powered agent systems for retail scenarios.</p>
+          </article>
           <article class="news-item">
             <time>Oct 2024</time>
             <p>Began working with Dr. Jingkang Yang on egocentric AI.</p>

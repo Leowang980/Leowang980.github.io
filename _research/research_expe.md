@@ -15,12 +15,6 @@
 
 ### Working Experience
 
-- **Synvo.ai**<br>
-  *Research Engineer Intern | Aug 2025 - Mar 2026 | Singapore*
-  - Led development of a VLM-powered AI copilot for retail scenarios, covering model training, agent construction, deployment, encryption, and system optimization.
-  - Contributed to long-horizon memory construction for smart-glass egocentric streaming videos.
-  - Researched feature inversion attacks against VLMs in egocentric scenarios.
-
-- **Action Intelligence**<br>
-  *Research Engineer Intern | May 2026 - Present | Shanghai, China*
-  - Designing and implementing scalable egocentric data collection pipelines for embodied AI using smart glasses, IMU sensors, AprilTag calibration, hand-pose estimation, and customized hardware.
+- **Research Engineering Internships**
+  - **Action Intelligence** (Shanghai, May–Aug 2026) — worked on a pipeline for collecting egocentric data using smart glasses.
+  - **Synvo.ai & MMLab-NTU** (Singapore, Aug 2025 – Mar 2026) — led development of a vision-language copilot for retail.

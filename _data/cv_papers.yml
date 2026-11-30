@@ -1,0 +1,30 @@
+published:
+  - id: prototype-regularization
+    venue: NeurIPS 2026
+    title: Rehearsal-Free Statistical Prototype Regularization for Federated Incremental Learning
+    authors: Xiuying Wang, Yichen Li, Jiahua Cheng, Xiwei Liu, Chuang Zhao, Bo Liu, Imran Razzak
+  - id: heterogeneity-aware-distillation
+    venue: NeurIPS 2026
+    title: Heterogeneity-aware Distillation for Federated Continual Learning
+    authors: Gaozhuo Liu, Yichen Li, Xiuying Wang, Yulong Li, Chuang Zhao, Yankai Jiang, Imran Razzak
+  - id: decoupled-replay
+    venue: ICML 2026
+    title: Lightweight Federated Incremental Learning via Decoupled Replay
+    authors: Xiuying Wang, Yichen Li, Hang Su, Gaozhuo Liu, Shiwei Li, Chuang Zhao, Jiangming Shi, Imran Razzak
+  - id: ego-r1
+    venue: TPAMI
+    title: "Ego-R1: Chain-of-Tool-Thought for Ultra-Long Egocentric Video Reasoning"
+    authors: S. Tian, R. Wang, H. Guo, P. Wu, Y. Dong, Xiuying Wang, Jingkang Yang, Hao Zhang, Hongyuan Zhu, Ziwei Liu
+  - id: feature-distillation
+    venue: NeurIPS 2025
+    title: Feature Distillation is the Better Choice for Model-Heterogeneous Federated Learning
+    authors: Yichen Li, Xiuying Wang, Wenchao Xu, Haozhao Wang, Yining Qi, Jiahua Dong, Ruixuan Li
+under_review:
+  - id: jevsoup
+    venue: ICASSP 2027
+    title: "JevSoup: System-One Routing for Training-Free LoRA Composition"
+    authors: Xiuying Wang, Jiahua Cheng, Shuotian Li, Yufan Cheng, Bowen Deng, Zhexuan Bai, Yichen Li
+  - id: federated-agent-skills
+    venue: AAAI 2027
+    title: "Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills"
+    authors: Qiyu Qin, JieMing Zheng, Xiuying Wang, Hanlin Cai, Bo Liu, Yichen Li, Ozgur B. Akan

@@ -12,10 +12,10 @@ redirect_from:
     <div>
       <p class="section-kicker">Curriculum Vitae</p>
       <h1>Xiuying Wang</h1>
-      <p>BSc Engineering student researching egocentric intelligence, VLM systems, and federated continual learning.</p>
+      <p>BSc Engineering student researching structured decision-making, efficient learning, and egocentric AI. Based in Beijing and available for an internship through June 2027.</p>
     </div>
     <div class="cv-hero__links">
-      <a href="mailto:xiuying.wang@se23.qmul.ac.uk">xiuying.wang@se23.qmul.ac.uk</a>
+      <a href="mailto:leowang980@outlook.com">leowang980@outlook.com</a>
       <a href="https://scholar.google.com/citations?user=wIUgjFoAAAAJ&hl=zh-CN&oi=ao">Google Scholar</a>
       <a href="https://www.linkedin.com/in/xiuying-wang-727428337/">LinkedIn</a>
       <a href="https://leowang980.github.io/">Website</a>
@@ -31,21 +31,13 @@ redirect_from:
     <div class="cv-section__body">
       <article class="cv-item">
         <div class="cv-item__topline">
-          <h3>Queen Mary University of London</h3>
-          <span class="cv-item__meta">Sep 2023 - July 2027</span>
-        </div>
-        <p>Bachelor of Science (Engineering)</p>
-      </article>
-
-      <article class="cv-item">
-        <div class="cv-item__topline">
           <h3>Beijing University of Posts and Telecommunications</h3>
           <span class="cv-item__meta">Sep 2023 - July 2027</span>
         </div>
-        <p>Bachelor of Science (Engineering)</p>
+        <p>Bachelor of Science (Engineering) in Internet of Things Engineering</p>
         <ul class="cv-list">
-          <li>Average Mark: 92/100</li>
-          <li>GPA: 3.81/4.0 (Ranking Top 10%)</li>
+          <li>Average mark of 91/100 and GPA of 3.78/4.0 (top 10%)</li>
+          <li>Expected classification: First-Class Honours</li>
         </ul>
       </article>
     </div>
@@ -54,50 +46,30 @@ redirect_from:
   <section class="cv-section" id="publications">
     <h2 class="cv-section__title">Publications</h2>
     <div class="cv-section__body publication-list">
-      <article class="publication">
-        <div class="publication__venue">ICML 2026</div>
+      {% for paper in site.data.cv_papers.published %}
+      <article class="publication" id="{{ paper.id }}">
+        <div class="publication__venue">{{ paper.venue }}</div>
         <div>
-          <h3>Lightweight Federated Incremental Learning via Decoupled Replay.</h3>
-          <p>Xiuying Wang, Yichen Li, Hang Su, Gaozhuo Liu, Shiwei Li, Chuang Zhao, Jiangming Shi, Imran Razzak</p>
+          <h3>{{ paper.title | escape }}</h3>
+          <p>{{ paper.authors | escape }}</p>
         </div>
       </article>
-
-      <article class="publication">
-        <div class="publication__venue">TPAMI</div>
-        <div>
-          <h3>Ego-R1: Chain-of-Tool-Thought for Ultra-Long Egocentric Video Reasoning.</h3>
-          <p>S. Tian, R. Wang, H. Guo, P. Wu, Y. Dong, Xiuying Wang, Jingkang Yang, Hao Zhang, Hongyuan Zhu, Ziwei Liu</p>
-        </div>
-      </article>
-
-      <article class="publication">
-        <div class="publication__venue">NeurIPS 2025</div>
-        <div>
-          <h3>Feature Distillation is the Better Choice for Model-Heterogeneous Federated Learning.</h3>
-          <p>Yichen Li, Xiuying Wang, Wenchao Xu, Haozhao Wang, Yining Qi, Jiahua Dong, Ruixuan Li</p>
-        </div>
-      </article>
+      {% endfor %}
     </div>
   </section>
 
   <section class="cv-section" id="under-review">
     <h2 class="cv-section__title">Under Review</h2>
     <div class="cv-section__body publication-list">
-      <article class="publication">
-        <div class="publication__venue">NeurIPS 2026</div>
+      {% for paper in site.data.cv_papers.under_review %}
+      <article class="publication" id="{{ paper.id }}">
+        <div class="publication__venue">{{ paper.venue }}</div>
         <div>
-          <h3>Rehearsal-Free Statistical Prototype Regularization for Federated Incremental Learning.</h3>
-          <p>Xiuying Wang, Yichen Li, Jiahua Cheng, Xiwei Liu, Chuang Zhao, Bo Liu, Imran Razzak</p>
+          <h3>{{ paper.title | escape }}</h3>
+          <p>{{ paper.authors | escape }}</p>
         </div>
       </article>
-
-      <article class="publication">
-        <div class="publication__venue">NeurIPS 2026</div>
-        <div>
-          <h3>Heterogeneity-aware Distillation for Federated Continual Learning.</h3>
-          <p>Gaozhuo Liu, Yichen Li, Xiuying Wang, Yulong Li, Chuang Zhao, Yankai Jiang, Imran Razzak</p>
-        </div>
-      </article>
+      {% endfor %}
     </div>
   </section>
 
@@ -106,14 +78,22 @@ redirect_from:
     <div class="cv-section__body">
       <article class="cv-item">
         <div class="cv-item__topline">
-          <h3>Egocentric Intelligence Research with Dr. Jingkang Yang</h3>
+          <h3>Queen Mary University of London</h3>
+          <span class="cv-item__meta">Aug 2026 – Present</span>
+        </div>
+        <p>Working with Dr. Changjae Oh on egocentric audio-visual understanding. I lead research on reference-aware speaker diarization and transcription, and develop audio-based memory systems that trigger video capture on demand.</p>
+      </article>
+
+      <article class="cv-item">
+        <div class="cv-item__topline">
+          <h3>Multimedia Lab, Nanyang Technological University (MMLab-NTU)</h3>
           <span class="cv-item__meta">Oct 2024 - Mar 2026</span>
         </div>
-        <p>Undergraduate Research Intern, working closely with Dr. Jingkang Yang · Singapore</p>
+        <p>Undergraduate Research Intern with Dr. Jingkang Yang in Ziwei Liu’s team · Singapore</p>
         <ul class="cv-list">
           <li><strong>EgoLife:</strong> supported the construction and annotation of the EgoLife dataset, and helped develop EgoRAG, a retrieval-augmented generation system for long-form egocentric video understanding.</li>
-          <li><strong>Ego-R1 [2]:</strong> participated in developing a reasoning-agent framework and benchmark for long egocentric video understanding, focusing on tool-augmented reasoning and evaluation design.</li>
-          <li><strong>Visual Generation:</strong> surveyed benchmarks for visual generation tasks, summarizing recent advances, representative methods, evaluation protocols, and emerging research directions.</li>
+          <li><strong>Ego-R1:</strong> helped develop a reasoning agent and a benchmark for long egocentric videos, focusing on tool use and evaluation design.</li>
+          <li><strong>Evaluation for Generation:</strong> surveyed how evaluators guide image and video generation through reinforcement learning, preference optimization, data selection, prompt refinement, and inference optimization.</li>
         </ul>
       </article>
 
@@ -124,8 +104,8 @@ redirect_from:
         </div>
         <p>Working closely with Yichen Li (Ph.D. Student) · Wuhan, China</p>
         <ul class="cv-list">
-          <li><strong>Heterogeneous Federated Learning [3]:</strong> developed a feature-distillation framework to address model heterogeneity in federated learning.</li>
-          <li><strong>Federated Continual Learning:</strong> led research on frameworks that leverage lightweight features for decoupled replay [1] and statistical prototypes for regularization [4], mitigating catastrophic forgetting in distributed settings.</li>
+          <li><strong>Heterogeneous Federated Learning:</strong> developed a feature-distillation framework for clients with different model architectures.</li>
+          <li><strong>Federated Continual Learning:</strong> led research on decoupled replay and statistical prototype regularization to mitigate catastrophic forgetting.</li>
         </ul>
       </article>
     </div>
@@ -135,28 +115,22 @@ redirect_from:
     <h2 class="cv-section__title">Working Experience</h2>
     <div class="cv-section__body">
       <article class="cv-item">
-        <div class="cv-item__topline">
-          <h3>Synvo.ai</h3>
-          <span class="cv-item__meta">Aug 2025 - Mar 2026</span>
-        </div>
-        <p>Research Engineer Intern in Chen Change Loy's team · Singapore</p>
+        <h3>Research Engineering Internships</h3>
         <ul class="cv-list">
-          <li><strong>AI Copilot for Retail Scenarios:</strong> led the end-to-end development pipeline, including model training, agent construction, deployment, encryption, and system optimization, to build a VLM-powered agent system for retail stores with detection, segmentation, and ReID capabilities.</li>
-          <li><strong>PoC for a Smart Glass Company:</strong> contributed to the construction of long-horizon memory for egocentric streaming videos captured by always-on smart glasses in everyday scenarios.</li>
-          <li><strong>Security for VLMs:</strong> conducted research on feature inversion attacks against VLMs in egocentric scenarios, analyzing privacy risks and investigating potential attack pipelines and defense mechanisms.</li>
+          <li><strong>Action Intelligence</strong> (Shanghai, May–Aug 2026) — worked with Dr. Jingkang Yang on egocentric data collection and processed multimodal recordings from Project Aria smart glasses.</li>
+          <li><strong>Synvo.ai &amp; MMLab-NTU</strong> (Singapore, Aug 2025 – Mar 2026) — led development of a vision-language copilot for retail in Chen Change Loy's team.</li>
         </ul>
       </article>
+    </div>
+  </section>
 
-      <article class="cv-item">
-        <div class="cv-item__topline">
-          <h3>Action Intelligence</h3>
-          <span class="cv-item__meta">May 2026 - Present</span>
-        </div>
-        <p>Research Engineer Intern with Dr. Jingkang Yang · Shanghai, China</p>
-        <ul class="cv-list">
-          <li><strong>Scalable Egocentric Data Collection for Embodied AI:</strong> designing and implementing a multimodal data-collection pipeline that integrates smart glasses, IMU sensors, AprilTag-based calibration, hand-pose estimation algorithms, and customized hardware to collect scalable egocentric interaction data for embodied intelligence research.</li>
-        </ul>
-      </article>
+  <section class="cv-section" id="awards">
+    <h2 class="cv-section__title">Awards</h2>
+    <div class="cv-section__body">
+      <ul class="skills-list">
+        <li>Undergraduate Merit Scholarship (Third Class), Beijing University of Posts and Telecommunications</li>
+        <li>Second Prize, Lanqiao Cup C++ Programming Competition</li>
+      </ul>
     </div>
   </section>
 
@@ -164,20 +138,20 @@ redirect_from:
     <h2 class="cv-section__title">Research Interests</h2>
     <div class="cv-section__body tag-grid">
       <article class="tag-block">
-        <h3>Egocentric Intelligence</h3>
-        <p>Egocentric video understanding, long-horizon memory, multimodal data collection, and embodied interaction datasets.</p>
+        <h3>Structured Decision-Making</h3>
+        <p>Discriminative foundation models, probabilistic option selection, and reusable decision capabilities for agents.</p>
       </article>
       <article class="tag-block">
-        <h3>VLM Systems</h3>
-        <p>Vision-language models, agentic multimodal systems, RAG, and real-world deployment for interactive AI applications.</p>
+        <h3>Efficient Learning &amp; Inference</h3>
+        <p>Knowledge distillation, lightweight adaptation, training-free routing, and LoRA composition.</p>
       </article>
       <article class="tag-block">
-        <h3>Federated Learning & Security</h3>
-        <p>Model-heterogeneous federated learning, privacy-preserving learning, and security analysis.</p>
+        <h3>Evaluation &amp; Reliability</h3>
+        <p>Cross-task generalization, robustness, probability calibration, and uncertainty estimation.</p>
       </article>
       <article class="tag-block">
-        <h3>Continual Learning</h3>
-        <p>Federated continual learning and catastrophic forgetting mitigation.</p>
+        <h3>Continual &amp; Reinforcement Learning</h3>
+        <p>Learning from interaction, mitigating catastrophic forgetting, and improving decision quality.</p>
       </article>
     </div>
   </section>
@@ -189,7 +163,9 @@ redirect_from:
         <li><strong>Programming:</strong> Python, C/C++, Java, MATLAB</li>
         <li><strong>Deep Learning & Multimodal AI:</strong> PyTorch, Transformers, LLMs/VLMs, RAG, agentic multimodal systems</li>
         <li><strong>Computer Vision & Egocentric Systems:</strong> Detection, segmentation, ReID, hand-pose estimation, AprilTag calibration, smart glasses/IMU data collection</li>
-        <li><strong>Machine Learning:</strong> Federated learning and continual learning</li>
+        <li><strong>Decision Models &amp; Adaptation:</strong> System One models, structured probabilistic routing, and LoRA composition</li>
+        <li><strong>Learning Methods:</strong> Knowledge distillation, reinforcement learning, continual learning, and federated learning</li>
+        <li><strong>Generative Modeling:</strong> Diffusion models and flow matching</li>
         <li><strong>Tools:</strong> Model deployment, distributed training, vector databases, Linux, Git, Docker</li>
       </ul>
     </div>
