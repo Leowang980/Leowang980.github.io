@@ -312,6 +312,35 @@ html[data-theme="dark"] .greedy-nav .hidden-links {
   line-height: 1.72;
 }
 
+.meetup-note {
+  max-width: 32rem;
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--data-warm);
+  background: linear-gradient(135deg, var(--data-warm-soft), var(--data-accent-soft));
+  color: var(--data-ink);
+}
+
+.meetup-note h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.35rem;
+}
+
+.meetup-note p {
+  margin: 0.4rem 0;
+  line-height: 1.5;
+}
+
+.meetup-note a {
+  display: inline-block;
+  padding: 0.25rem 0;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .home-hero__icons {
   display: flex;
   flex-wrap: wrap;

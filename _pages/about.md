@@ -12,6 +12,16 @@ author_profile: false
         <h1>Xiuying Wang</h1>
         <p class="home-hero__cn">王修荧</p>
       </div>
+      <aside class="meetup-note" id="neurips-meetup" aria-labelledby="meetup-title">
+        <h2 id="meetup-title">Meet me at NeurIPS 2026</h2>
+        <p>I’ll be in <strong>Sydney, December 4–14</strong>. If you’ll be there too, I’d love to meet up.</p>
+        <a href="#contact">Let’s connect <span aria-hidden="true">↓</span></a>
+      </aside>
+      <script>
+        if (Date.now() >= Date.parse("2026-12-15T00:00:00+11:00")) {
+          document.getElementById("neurips-meetup").remove();
+        }
+      </script>
       <div class="home-hero__icons" aria-label="profile links">
         <a href="mailto:xiuying.wang@se23.qmul.ac.uk" aria-label="Email" title="Email">
           <i class="fa-solid fa-envelope" aria-hidden="true"></i>
