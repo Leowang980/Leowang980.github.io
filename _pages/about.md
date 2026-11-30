@@ -73,7 +73,7 @@ author_profile: false
     <div class="news-list">
       <article class="news-item">
         <time datetime="2026-09">Sep 2026</time>
-        <p>Two of our papers on federated learning were accepted to NeurIPS 2026, one on <a href="/cv/#prototype-regularization">statistical prototype regularization</a> and one on <a href="/cv/#heterogeneity-aware-distillation">heterogeneity-aware distillation</a>.</p>
+        <p>Two of our papers were accepted to NeurIPS 2026, one on <a href="/cv/#prototype-regularization">statistical prototype regularization</a> and one on <a href="/cv/#heterogeneity-aware-distillation">heterogeneity-aware distillation</a>.</p>
       </article>
       <article class="news-item">
         <time>May 2026</time>
