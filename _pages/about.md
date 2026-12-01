@@ -82,6 +82,10 @@ author_profile: false
     </div>
     <div class="news-list">
       <article class="news-item">
+        <time datetime="2026-12">Dec 2026</time>
+        <p><a href="/cv/#federated-agent-skills"><em>Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills</em></a> was accepted to AAAI 2027.</p>
+      </article>
+      <article class="news-item">
         <time datetime="2026-09">Sep 2026</time>
         <p>Two of our papers were accepted to NeurIPS 2026, one on <a href="/cv/#prototype-regularization">statistical prototype regularization</a> and one on <a href="/cv/#heterogeneity-aware-distillation">heterogeneity-aware distillation</a>.</p>
       </article>
@@ -97,16 +101,16 @@ author_profile: false
         <time>May 2026</time>
         <p><em>Ego-R1: Chain-of-Tool-Thought for Ultra-Long Egocentric Video Reasoning</em> was accepted to IEEE TPAMI.</p>
       </article>
-      <article class="news-item">
-        <time>Sep 2025</time>
-        <p><em>Feature Distillation is the Better Choice for Model-Heterogeneous Federated Learning</em>, my first paper, was accepted to NeurIPS 2025. Grateful to Yichen Li for his guidance.</p>
-      </article>
       <details class="news-more">
         <summary>
           <span class="news-more__show">View older news</span>
           <span class="news-more__hide">Hide older news</span>
         </summary>
         <div class="news-more__list">
+          <article class="news-item">
+            <time>Sep 2025</time>
+            <p><em>Feature Distillation is the Better Choice for Model-Heterogeneous Federated Learning</em>, my first paper, was accepted to NeurIPS 2025. Grateful to Yichen Li for his guidance.</p>
+          </article>
           <article class="news-item">
             <time>Aug 2025</time>
             <p>Started as a Research Engineer Intern at Synvo.ai, working on VLM-powered agent systems for retail scenarios.</p>

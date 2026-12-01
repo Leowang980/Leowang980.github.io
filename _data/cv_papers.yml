@@ -1,4 +1,8 @@
 published:
+  - id: federated-agent-skills
+    venue: AAAI 2027
+    title: "Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills"
+    authors: Qiyu Qin, JieMing Zheng, Xiuying Wang, Hanlin Cai, Bo Liu, Yichen Li, Ozgur B. Akan
   - id: prototype-regularization
     venue: NeurIPS 2026
     title: Rehearsal-Free Statistical Prototype Regularization for Federated Incremental Learning
@@ -24,7 +28,3 @@ under_review:
     venue: ICASSP 2027
     title: "JevSoup: System-One Routing for Training-Free LoRA Composition"
     authors: Xiuying Wang, Jiahua Cheng, Shuotian Li, Yufan Cheng, Bowen Deng, Zhexuan Bai, Yichen Li
-  - id: federated-agent-skills
-    venue: AAAI 2027
-    title: "Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills"
-    authors: Qiyu Qin, JieMing Zheng, Xiuying Wang, Hanlin Cai, Bo Liu, Yichen Li, Ozgur B. Akan
