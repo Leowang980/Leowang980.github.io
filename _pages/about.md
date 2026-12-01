@@ -61,6 +61,7 @@ author_profile: false
       <div class="home-about__text">
         <p>
           I am currently pursuing a Bachelor of Science (Engineering) at <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a> and <a href="https://english.bupt.edu.cn/">Beijing University of Posts and Telecommunications</a>.
+          In 2027, I’ll join <a href="https://kaiyangzhou.github.io/">Professor Kaiyang Zhou</a>’s group as a PhD student.
         </p>
         <p>
           I have been fortunate to receive kind and valuable guidance from <a href="https://yichenli-hust.github.io/">Yichen Li</a> and <a href="https://jingkangyang.com/">Dr. Jingkang Yang</a>. With Yichen, I work on federated learning and continual learning. With Dr. Yang, I explore egocentric AI and multimodal learning.
