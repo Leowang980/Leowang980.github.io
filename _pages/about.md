@@ -7,13 +7,16 @@ author_profile: false
 <main class="home-page">
   <section class="home-hero" id="top">
     <div class="home-hero__content">
-      <p class="home-hero__eyebrow">BSc Engineering · AI Research</p>
+      <p class="home-hero__eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>BSc Engineering · AI Research</p>
       <div class="home-hero__name">
         <h1>Xiuying Wang</h1>
         <p class="home-hero__cn">王修荧</p>
       </div>
       <aside class="meetup-note" id="neurips-meetup" aria-labelledby="meetup-title">
-        <h2 id="meetup-title">Meet me at NeurIPS 2026</h2>
+        <div class="meetup-note__header">
+          <span class="meetup-note__badge">Sydney · Dec 4–14</span>
+          <h2 id="meetup-title">Meet me at NeurIPS 2026</h2>
+        </div>
         <p>I’ll be in <strong>Sydney, December 4–14</strong>. If you’ll be there too, I’d love to meet up.</p>
         <a href="#contact">Let’s connect <span aria-hidden="true">↓</span></a>
       </aside>
@@ -39,19 +42,20 @@ author_profile: false
     </div>
 
     <div class="home-hero__side">
+      <p class="home-hero__index-label">Index</p>
       <nav class="home-hero__menu" aria-label="homepage sections">
-        <a href="#about">About</a>
-        <a href="#news">News</a>
-        <a href="#publications">Publications</a>
-        <a href="#contact">Contact</a>
-        <a href="/cv/">CV</a>
+        <a href="#about"><span class="menu-index">01</span><span class="menu-label">About</span><span class="menu-arrow" aria-hidden="true">→</span></a>
+        <a href="#news"><span class="menu-index">02</span><span class="menu-label">News</span><span class="menu-arrow" aria-hidden="true">→</span></a>
+        <a href="#publications"><span class="menu-index">03</span><span class="menu-label">Publications</span><span class="menu-arrow" aria-hidden="true">→</span></a>
+        <a href="#contact"><span class="menu-index">04</span><span class="menu-label">Contact</span><span class="menu-arrow" aria-hidden="true">→</span></a>
+        <a href="/cv/"><span class="menu-index">05</span><span class="menu-label">CV</span><span class="menu-arrow" aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </section>
 
   <section class="home-section" id="about">
-    <div>
-      <p class="section-kicker">Profile</p>
+    <div class="section-header">
+      <p class="section-kicker"><span class="section-num">01</span>Profile</p>
       <h2>About</h2>
     </div>
     <div class="home-about">
@@ -77,8 +81,8 @@ author_profile: false
   </section>
 
   <section class="home-section" id="news">
-    <div>
-      <p class="section-kicker">Updates</p>
+    <div class="section-header">
+      <p class="section-kicker"><span class="section-num">02</span>Updates</p>
       <h2>News</h2>
     </div>
     <div class="news-list">
@@ -130,8 +134,8 @@ author_profile: false
   </section>
 
   <section class="home-section" id="publications">
-    <div>
-      <p class="section-kicker">Selected Work</p>
+    <div class="section-header">
+      <p class="section-kicker"><span class="section-num">03</span>Selected Work</p>
       <h2>Publications</h2>
     </div>
     <div class="publication-list">
@@ -141,8 +145,11 @@ author_profile: false
         </figure>
         <div class="publication__content">
           <h3><a href="/files/JevSoup.pdf">JevSoup: System-One Routing for Training-Free LoRA Composition.</a></h3>
-          <p>Xiuying Wang, Jiahua Cheng, Shuotian Li, Yufan Cheng, Bowen Deng, Zhexuan Bai, Yichen Li</p>
-          <p><a href="/files/JevSoup.pdf">PDF</a> · <a href="https://github.com/Leowang980/JevSoup">Code</a></p>
+          <p class="publication__authors"><strong class="author-self">Xiuying Wang</strong>, Jiahua Cheng, Shuotian Li, Yufan Cheng, Bowen Deng, Zhexuan Bai, Yichen Li</p>
+          <div class="publication__links">
+            <a class="pub-pill" href="/files/JevSoup.pdf"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> PDF</a>
+            <a class="pub-pill" href="https://github.com/Leowang980/JevSoup"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+          </div>
         </div>
         <div class="publication__venue">Preprint 2026</div>
       </article>
@@ -153,7 +160,7 @@ author_profile: false
         </figure>
         <div class="publication__content">
           <h3>Lightweight Federated Incremental Learning via Decoupled Replay.</h3>
-          <p>Xiuying Wang, Yichen Li, Hang Su, Gaozhuo Liu, Shiwei Li, Chuang Zhao, Jiangming Shi, Imran Razzak</p>
+          <p class="publication__authors"><strong class="author-self">Xiuying Wang</strong>, Yichen Li, Hang Su, Gaozhuo Liu, Shiwei Li, Chuang Zhao, Jiangming Shi, Imran Razzak</p>
         </div>
         <div class="publication__venue">ICML 2026</div>
       </article>
@@ -164,7 +171,7 @@ author_profile: false
         </figure>
         <div class="publication__content">
           <h3>Ego-R1: Chain-of-Tool-Thought for Ultra-Long Egocentric Video Reasoning.</h3>
-          <p>S. Tian, R. Wang, H. Guo, P. Wu, Y. Dong, Xiuying Wang, Jingkang Yang, Hao Zhang, Hongyuan Zhu, Ziwei Liu</p>
+          <p class="publication__authors">S. Tian, R. Wang, H. Guo, P. Wu, Y. Dong, <strong class="author-self">Xiuying Wang</strong>, Jingkang Yang, Hao Zhang, Hongyuan Zhu, Ziwei Liu</p>
         </div>
         <div class="publication__venue">TPAMI</div>
       </article>
@@ -175,7 +182,7 @@ author_profile: false
         </figure>
         <div class="publication__content">
           <h3>Feature Distillation is the Better Choice for Model-Heterogeneous Federated Learning.</h3>
-          <p>Yichen Li, Xiuying Wang, Wenchao Xu, Haozhao Wang, Yining Qi, Jiahua Dong, Ruixuan Li</p>
+          <p class="publication__authors">Yichen Li, <strong class="author-self">Xiuying Wang</strong>, Wenchao Xu, Haozhao Wang, Yining Qi, Jiahua Dong, Ruixuan Li</p>
         </div>
         <div class="publication__venue">NeurIPS 2025</div>
       </article>
@@ -183,8 +190,8 @@ author_profile: false
   </section>
 
   <section class="home-section home-visitors" id="visitors">
-    <div>
-      <p class="section-kicker">Global Reach</p>
+    <div class="section-header">
+      <p class="section-kicker"><span class="section-num">04</span>Global Reach</p>
       <h2>Visitors</h2>
     </div>
     <div class="visitor-map">
@@ -196,8 +203,8 @@ author_profile: false
   </section>
 
   <section class="home-section" id="contact">
-    <div>
-      <p class="section-kicker">Get in Touch</p>
+    <div class="section-header">
+      <p class="section-kicker"><span class="section-num">05</span>Get in Touch</p>
       <h2>Contact</h2>
     </div>
     <div class="home-contact">
@@ -207,11 +214,11 @@ author_profile: false
         <strong>xiuying.wang@se23.qmul.ac.uk</strong>
         <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
       </a>
-      <div class="home-contact__wechat">
+      <button type="button" class="home-contact__wechat" data-copy="WANGXYwsx" aria-label="Copy WeChat ID WANGXYwsx">
         <span>WeChat</span>
         <strong>WANGXYwsx</strong>
-        <i class="fa-brands fa-weixin" aria-hidden="true"></i>
-      </div>
+        <span class="copy-hint"><span class="copy-hint__label">Copy</span> <i class="fa-brands fa-weixin" aria-hidden="true"></i></span>
+      </button>
     </div>
   </section>
 </main>

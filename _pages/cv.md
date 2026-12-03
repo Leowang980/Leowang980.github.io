@@ -49,9 +49,9 @@ redirect_from:
       {% for paper in site.data.cv_papers.published %}
       <article class="publication" id="{{ paper.id }}">
         <div class="publication__venue">{{ paper.venue }}</div>
-        <div>
+        <div class="publication__content">
           <h3>{{ paper.title | escape }}</h3>
-          <p>{{ paper.authors | escape }}</p>
+          <p class="publication__authors">{{ paper.authors | escape | replace: 'Xiuying Wang', '<strong class="author-self">Xiuying Wang</strong>' }}</p>
         </div>
       </article>
       {% endfor %}
@@ -64,9 +64,9 @@ redirect_from:
       {% for paper in site.data.cv_papers.under_review %}
       <article class="publication" id="{{ paper.id }}">
         <div class="publication__venue">{{ paper.venue }}</div>
-        <div>
+        <div class="publication__content">
           <h3>{{ paper.title | escape }}</h3>
-          <p>{{ paper.authors | escape }}</p>
+          <p class="publication__authors">{{ paper.authors | escape | replace: 'Xiuying Wang', '<strong class="author-self">Xiuying Wang</strong>' }}</p>
         </div>
       </article>
       {% endfor %}
