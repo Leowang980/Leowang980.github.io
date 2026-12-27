@@ -97,8 +97,8 @@
     var height = 0;
     var points = [];
     var pointer = { x: -9999, y: -9999 };
-    var maxDistance = 175;
-    var particleCount = 95;
+    var maxDistance = 195;
+    var particleCount = 150;
 
     function resize() {
       var ratio = Math.min(window.devicePixelRatio || 1, 2);
@@ -109,14 +109,14 @@
       canvas.style.width = width + "px";
       canvas.style.height = height + "px";
       context.setTransform(ratio, 0, 0, ratio, 0, 0);
-      particleCount = Math.min(135, Math.max(55, Math.round(width * height / 14500)));
+      particleCount = Math.min(220, Math.max(90, Math.round(width * height / 8800)));
       points = Array.from({ length: particleCount }, function () {
         return {
           x: Math.random() * width,
           y: Math.random() * height,
-          vx: (Math.random() - 0.5) * 0.45,
-          vy: (Math.random() - 0.5) * 0.45,
-          r: 0.75 + Math.random() * 1.15,
+          vx: (Math.random() - 0.5) * 0.72,
+          vy: (Math.random() - 0.5) * 0.72,
+          r: 0.9 + Math.random() * 1.45,
           warm: Math.random() < 0.28
         };
       });
@@ -125,8 +125,8 @@
     function draw() {
       context.clearRect(0, 0, width, height);
       var dark = document.documentElement.getAttribute("data-theme") === "dark";
-      var sagePoint = dark ? "rgba(159,186,179,0.42)" : "rgba(90,118,111,0.34)";
-      var warmPoint = dark ? "rgba(214,162,142,0.42)" : "rgba(162,105,85,0.34)";
+      var sagePoint = dark ? "rgba(159,186,179,0.58)" : "rgba(90,118,111,0.52)";
+      var warmPoint = dark ? "rgba(214,162,142,0.56)" : "rgba(162,105,85,0.48)";
       var lineColor = dark ? "rgba(159,186,179," : "rgba(90,118,111,";
       var pointerLine = dark ? "rgba(214,162,142," : "rgba(162,105,85,";
 
@@ -155,8 +155,8 @@
             context.beginPath();
             context.moveTo(p.x, p.y);
             context.lineTo(q.x, q.y);
-            context.strokeStyle = lineColor + (0.14 * (1 - distance / maxDistance)).toFixed(3) + ")";
-            context.lineWidth = 0.85;
+            context.strokeStyle = lineColor + (0.24 * (1 - distance / maxDistance)).toFixed(3) + ")";
+            context.lineWidth = 1;
             context.stroke();
           }
         }
@@ -164,12 +164,12 @@
         var px = p.x - pointer.x;
         var py = p.y - pointer.y;
         var pointerDistance = Math.sqrt(px * px + py * py);
-        if (pointerDistance < 250) {
+        if (pointerDistance < 300) {
           context.beginPath();
           context.moveTo(p.x, p.y);
           context.lineTo(pointer.x, pointer.y);
-          context.strokeStyle = pointerLine + (0.3 * (1 - pointerDistance / 250)).toFixed(3) + ")";
-          context.lineWidth = 0.9;
+          context.strokeStyle = pointerLine + (0.46 * (1 - pointerDistance / 300)).toFixed(3) + ")";
+          context.lineWidth = 1.05;
           context.stroke();
         }
       }
