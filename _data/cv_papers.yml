@@ -1,6 +1,6 @@
 published:
   - id: federated-agent-skills
-    venue: AAAI 2027
+    venue: AAAI 2027 (Oral)
     title: "Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills"
     authors: Qiyu Qin, JieMing Zheng, Xiuying Wang, Hanlin Cai, Bo Liu, Yichen Li, Ozgur B. Akan
   - id: prototype-regularization

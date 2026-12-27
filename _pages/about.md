@@ -88,7 +88,7 @@ author_profile: false
     <div class="news-list">
       <article class="news-item">
         <time datetime="2026-12">Dec 2026</time>
-        <p><a href="/cv/#federated-agent-skills"><em>Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills</em></a> was accepted to AAAI 2027.</p>
+        <p><a href="/cv/#federated-agent-skills"><em>Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills</em></a> was accepted to AAAI 2027 as an <strong>Oral</strong> presentation. Congratulations to <a href="https://qiyuqin-hust.github.io/">Qiyu</a>!</p>
       </article>
       <article class="news-item">
         <time datetime="2026-09">Sep 2026</time>
